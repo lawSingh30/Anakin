@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.anakin/
+.venv/
+venv/
+.rollback/
+deliverables/
+*.sqlite*
+*.db
+.env
+.env.*
+*.pem
+*.key
+*.log
+build/
+dist/
+.pytest_cache/
